@@ -94,6 +94,16 @@ class TestDemoJUnitTest {
 	                arguments(45, 50, -5, false)
 	        );
 	}
+	
+	@Test
+	void assertThatPairsOfPositiveNumbersAreSubtractedCorrectly() {
+	
+		TestDemo testDemo = new TestDemo();
+		
+		assertThat(testDemo.subtractPositive(67, 10)).isEqualTo(57);
+		assertThat(testDemo.subtractPositive(3,1)).isEqualTo(2);
+		assertThat(testDemo.subtractPositive(42, 42)).isEqualTo(0);
+	}	
 
 //Method that inserts 5 into random int to test if method works
 	@Test
